@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python / Django
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+db.sqlite3
+*.log
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# IDEs
+.vscode/
+.idea/
